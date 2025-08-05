@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block title %}Login Page{% endblock %}
+
+{% block content %}
+<h1 class="display-1">Login Page</h1>
+<form method="post" action="{{ url_for('login') }}">
+    <label for="username">Username:</label>
+    <input type="text" class="form-control" id="username" name="username" required>
+    <br>
+    <label for="password">Password:</label>
+    <input type="password" class="form-control" id="password" name="password" required>
+    <br>
+    <button type="button" class="btn btn-primary">Login</button>
+</form>
+{% endblock%}
+

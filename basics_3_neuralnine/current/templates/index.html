@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block title %}Home Page{% endblock %}
+
+{% block content %}
+<h1>Home Page</h1>
+<p>This is the home page of the Flask application.</p>
+<p>Feel free to explore the features and functionalities.</p>
+<ul>
+{% for item in myList %}
+    {% if item == 3 %}
+        <li><strong>{{ item }}</strong> (This is a special item)</li>
+    {% else %}
+        <li>{{ item }}</li>
+    {% endif %}
+{% endfor %}
+</ul>
+<p>{{ myString|reverse_string}}</p>
+<p>{{ myString|upper }}</p>
+<p>{{ myString|lower }}</p>
+<p>{{ myString|alternate_case }}</p>
+
+<a href="{{ url_for('other') }}">Other</a>
+
+{% endblock %}
